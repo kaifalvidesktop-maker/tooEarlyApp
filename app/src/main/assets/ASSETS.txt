@@ -1,0 +1,6 @@
+Bundled (original, generated for this project):
+  assets/cat.gif                    - dancing cat with headphones
+  res/raw/alarm_music.mp3           - funny bouncy alarm tune (12.8 s loop)
+Auto-downloaded at build time (Gradle task downloadModel):
+  assets/efficientdet_lite0.tflite  - MediaPipe EfficientDet-Lite0 for the scan mission
+Replace cat.gif / alarm_music.mp3 with your own files any time (keep the same names).

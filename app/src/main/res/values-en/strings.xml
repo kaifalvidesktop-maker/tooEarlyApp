@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Too Early Alarm</string>
+    <string name="tagline">Wake up one person, without disturbing the other</string>
+    <string name="default_boy">Boy</string>
+    <string name="default_girl">Girl</string>
+    <string name="p0_ok">✅ P0 ready — scaffold works</string>
+
+    <string name="mode_vib">Vibration only</string>
+    <string name="mode_vib_d">Phone buzzes on his side of the pillow</string>
+    <string name="mode_whisper">Whisper alarm</string>
+    <string name="mode_whisper_d">Very soft tune, slowly rising</string>
+    <string name="mode_silent">Silent wave</string>
+    <string name="mode_silent_d">No sound, gentle vibration only</string>
+    <string name="mode_ear">Earphone mode</string>
+    <string name="mode_ear_d">Sound only in earphones</string>
+
+    <string name="start_mission">Start Mission</string>
+    <string name="emergency">Emergency</string>
+    <string name="good_morning">Good morning!</string>
+
+    <string name="t_glass">Glass</string>
+    <string name="h_glass">Find a glass or cup and show it to the camera</string>
+    <string name="t_brush">Brush</string>
+    <string name="h_brush">Find a toothbrush and show it to the camera</string>
+
+    <string name="notif_channel">Alarm</string>
+    <string name="ringing_text">%1$s, wake up — quietly! 🤫</string>
+    <string name="wakes_chip">Wakes: %1$s</string>
+    <string name="alarm_tune">🎵 Alarm tune</string>
+    <string name="type_hint">Type this line exactly</string>
+    <string name="type_done">Done ✔</string>
+    <string name="emergency_cancel">Cancel</string>
+    <string name="happy_line">%1$s is sleeping peacefully… Zzz 💤\nNo fight today! ❤️</string>
+    <string name="happy_close">OK</string>
+    <string name="dev_title">Test panel (home screen arrives in P5)</string>
+    <string name="dev_perm">Allow notifications</string>
+    <string name="dev_fs">Fix full-screen permission</string>
+    <string name="dev_test">Test alarm in 10 seconds</string>
+    <string name="dev_set1">Set a real alarm 1 minute from now</string>
+    <string name="dev_done">Scheduled — lock the phone and wait</string>
+
+    <string name="home_empty">No alarms yet — tap + below</string>
+    <string name="new_alarm">New alarm</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="test_10">Test (10 s)</string>
+    <string name="boy_label">Who wakes up</string>
+    <string name="girl_label">Who sleeps</string>
+    <string name="mission_scan">📷 Scan</string>
+    <string name="mission_type">⌨️ Type</string>
+    <string name="mission_voice">🎤 Voice</string>
+    <string name="whisper_cap">Whisper max volume: %1$d%%</string>
+    <string name="escalate">Slowly get louder if not up</string>
+    <string name="fs_warn">Without full-screen permission the alarm will not show on the lock screen</string>
+    <string name="fs_btn">Allow</string>
+    <string name="story_btn">📖 Watch story</string>
+    <string name="next_scene">Next scene →</string>
+    <string name="story_finish">Set my alarm ✔</string>
+    <string name="once">Once</string>
+    <string name="everyday">Every day</string>
+    <string name="s1_t">11 PM</string>
+    <string name="s1_b">%1$s and %2$s sleep in the same bed. Dark room, soft blanket. So peaceful!</string>
+    <string name="s2_t">5:00 AM</string>
+    <string name="s2_b">%1$s\'s alarm: "BEEP BEEP BEEP!!!" scary loud!</string>
+    <string name="s3_t">%2$s woke up!</string>
+    <string name="s3_b">Face under the blanket: "WHAT is my boyfriend\'s alarm, why so early, too early for all this!"</string>
+    <string name="s4_t">Every single day</string>
+    <string name="s4_b">%1$s sneaks out quietly, but %2$s cannot sleep again. Daily fight! 😤</string>
+    <string name="s5_t">The solution!</string>
+    <string name="s5_b">They made Too Early Alarm — wakes only %1$s, not %2$s.</string>
+    <string name="s6_t">Happy ending</string>
+    <string name="s6_b">%1$s got up silently. %2$s sleeps peacefully. No fight! ❤️</string>
+    <string name="scan_find">Find this</string>
+    <string name="scan_need_cam">Camera permission needed</string>
+    <string name="scan_grant">Allow</string>
+    <string name="voice_title">Say the word on beat to turn off the alarm</string>
+    <string name="voice_wait">Waiting…</string>
+    <string name="voice_listen">Listening… say it!</string>
+    <string name="voice_again">Say it again</string>
+    <string name="voice_go">Go!</string>
+
+    <string name="pick_sound">🎵 Pick a song</string>
+    <string name="sound_default">Default tune</string>
+    <string name="settings_title">Settings</string>
+    <string name="battery_ok">✅ Battery optimisation off — alarm is reliable</string>
+    <string name="battery_bad">⚠️ Battery optimisation on — alarm may be late</string>
+    <string name="battery_btn">Fix</string>
+    <string name="perm_notif">Notifications</string>
+    <string name="perm_cam">Camera (scan mission)</string>
+    <string name="perm_mic">Microphone (voice mission)</string>
+    <string name="perm_fs">Full-screen alarm</string>
+    <string name="model_scan">Scan model file</string>
+    <string name="open_app_settings">Open app settings</string>
+    <string name="back">← Back</string>
+</resources>
